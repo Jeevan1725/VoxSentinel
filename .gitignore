@@ -1,0 +1,34 @@
+# Android/Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# App build outputs
+/app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local audio/data (privacy)
+*.pcm
+*.wav
+*.mp3
+*.m4a
+capture-*.pcm
+voxsentinel_*.pcm
+voxsentinel_*.wav
+auto_*.pcm
+auto_*.wav
+testB*
+capture*.pcm
+capture*.wav
+
+# Python helper outputs
+__pycache__/
