@@ -21,15 +21,15 @@ VoxSentinel is an on-device, offline Android framework for detecting voice phish
 - `docs/dataset2B_metadata.md` — 8 synthetic telephony calls
 - 16 WAV files generated via ElevenLabs (`eleven_multilingual_v2`) with telephony degradation (bandpass 300–3400 Hz, noise SNR 12 dB, echo 40 ms, dropouts 1%, hiss 0.002)
 
-### ✅ Phase 3 — VAD + ASR + WER/CER Evaluation
-- Silero VAD (threshold 0.5, min speech 250 ms, min silence 100 ms)
-- faster-whisper `small`, `language=ta`
-- `dataset2B_transcripts.json` (chunk-level with timestamps)
-- `dataset2B_references.json` (ground truth Tanglish text)
-- Raw WER/CER: clean 0.963/1.049, degraded 0.981/1.125
-- Post-transliteration CER (Tamil→ITRANS): clean 0.632, degraded 0.758
-- Key finding: telephony degradation adds +0.126 CER; Whisper outputs Tamil script for English words (code-switch mismatch)
-- `docs/dataset2B_wer_cer.md`
+### ✅ Phase 3B — Dataset 2C (28 calls, 4 voices, 20 archetypes)
+
+- 28 calls (20 scam + 8 normal), 4 voices: Arjun + Bhuvan (scammers), Ishwari + Meera (victims)
+- VAD-aligned turn boundaries (`remeasure_timestamps.py`, all 28 calls: aligned == ref_turns)
+- `initial_prompt` (Latin Tanglish) + `condition_on_previous_text=False` → ASR runs on faster-whisper `small`
+- WER/CER: clean **0.824 / 0.726**, degraded **0.858 / 0.734** (avg)
+- Best: `nm07_order_support_legit` (CER 0.213); worst degraded: `sc04_microsoft_virus` (CER 0.994, VAD collapse)
+- Chunk annotations: **711 chunks, 707 aligned (99.4%)**, stages 0–5 all represented
+- `docs/dataset2C_wer_cer.md`, `docs/dataset2C_annotations.md`
 
 ### ⏳ Phase 4 — Code-switch normalizer + MuRIL + risk engine
 ### ⏳ Phase 5 — On-device integration + alert UI
