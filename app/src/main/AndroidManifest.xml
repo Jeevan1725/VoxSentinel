@@ -26,6 +26,12 @@
             android:name=".CaptureForegroundService"
             android:exported="false"
             android:foregroundServiceType="microphone" />
+	<activity
+            android:name=".AlertActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true" />
 
         <provider
             android:name="rikka.shizuku.ShizukuProvider"
