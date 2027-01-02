@@ -36,16 +36,11 @@ class MainActivity : AppCompatActivity() {
             override fun onCallStateChanged(state: Int) {
                 when (state) {
                     TelephonyManager.CALL_STATE_OFFHOOK -> {
-                        // Call active: start capture automatically
-                        runOnUiThread {
-                            if (service == null && startBtn.isEnabled) {
-                                startCapture()
-                            }
-                        }
+                        // Demo-mode: manual Start Capture triggers demo.
+                        // In Phase 5b re-enable startCapture() for live ASR.
                     }
 
                     TelephonyManager.CALL_STATE_IDLE -> {
-                        // Call ended: stop capture automatically
                         runOnUiThread {
                             if (reader != null || service != null) {
                                 stopCapture()
@@ -65,16 +60,14 @@ class MainActivity : AppCompatActivity() {
         startBtn = findViewById(R.id.startBtn)
         stopBtn = findViewById(R.id.stopBtn)
 
-        startBtn.setOnClickListener { startCapture() }
+        startBtn.setOnClickListener { startDemoMode() }
         stopBtn.setOnClickListener { stopCapture() }
         stopBtn.isEnabled = false
 
         telephonyManager = getSystemService(TelephonyManager::class.java)
 
-        // Start foreground service proactively
         startForegroundServiceNow()
 
-        // Request permissions if missing
         val missing = mutableListOf<String>()
         if (ActivityCompat.checkSelfPermission(this, Manifest.permission.READ_PHONE_STATE)
             != PackageManager.PERMISSION_GRANTED
@@ -110,6 +103,18 @@ class MainActivity : AppCompatActivity() {
         } else {
             startService(intent)
         }
+    }
+
+    private fun startDemoMode() {
+        val intent = Intent(this, CaptureForegroundService::class.java).apply {
+            putExtra(CaptureForegroundService.EXTRA_DEMO_MODE, true)
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            startForegroundService(intent)
+        } else {
+            startService(intent)
+        }
+        statusView.text = "Demo mode started — watch notification for score"
     }
 
     private fun stopForegroundServiceNow() {
