@@ -1,0 +1,483 @@
+{
+ "sc16_mutual_fund": [
+  {
+   "chunk_id": 0,
+   "start_s": 0.0,
+   "score": 8,
+   "stage_hits": {
+    "1": 1
+   },
+   "max_stage": 1,
+   "victim_confirmed": false,
+   "alert": "NONE"
+  },
+  {
+   "chunk_id": 1,
+   "start_s": 4.92,
+   "score": 16,
+   "stage_hits": {
+    "1": 1
+   },
+   "max_stage": 1,
+   "victim_confirmed": false,
+   "alert": "NONE"
+  },
+  {
+   "chunk_id": 2,
+   "start_s": 7.74,
+   "score": 24,
+   "stage_hits": {
+    "1": 1
+   },
+   "max_stage": 1,
+   "victim_confirmed": false,
+   "alert": "LOW"
+  },
+  {
+   "chunk_id": 3,
+   "start_s": 9.38,
+   "score": 32,
+   "stage_hits": {
+    "1": 1
+   },
+   "max_stage": 1,
+   "victim_confirmed": false,
+   "alert": "LOW"
+  },
+  {
+   "chunk_id": 4,
+   "start_s": 10.14,
+   "score": 40,
+   "stage_hits": {
+    "1": 1
+   },
+   "max_stage": 1,
+   "victim_confirmed": false,
+   "alert": "LOW"
+  },
+  {
+   "chunk_id": 5,
+   "start_s": 13.08,
+   "score": 48,
+   "stage_hits": {
+    "1": 1
+   },
+   "max_stage": 2,
+   "victim_confirmed": false,
+   "alert": "MEDIUM"
+  },
+  {
+   "chunk_id": 6,
+   "start_s": 15.34,
+   "score": 56,
+   "stage_hits": {
+    "1": 1
+   },
+   "max_stage": 2,
+   "victim_confirmed": false,
+   "alert": "MEDIUM"
+  },
+  {
+   "chunk_id": 7,
+   "start_s": 16.74,
+   "score": 64,
+   "stage_hits": {
+    "1": 1
+   },
+   "max_stage": 2,
+   "victim_confirmed": false,
+   "alert": "MEDIUM"
+  },
+  {
+   "chunk_id": 8,
+   "start_s": 22.7,
+   "score": 77,
+   "stage_hits": {
+    "1": 1
+   },
+   "max_stage": 3,
+   "victim_confirmed": false,
+   "alert": "HIGH"
+  },
+  {
+   "chunk_id": 9,
+   "start_s": 49.18,
+   "score": 100,
+   "stage_hits": {
+    "1": 1
+   },
+   "max_stage": 5,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  }
+ ],
+ "sc17_gas_bill": [
+  {
+   "chunk_id": 0,
+   "start_s": 0.0,
+   "score": 13,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 2,
+   "victim_confirmed": false,
+   "alert": "NONE"
+  },
+  {
+   "chunk_id": 1,
+   "start_s": 3.7,
+   "score": 26,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 2,
+   "victim_confirmed": false,
+   "alert": "LOW"
+  },
+  {
+   "chunk_id": 2,
+   "start_s": 7.46,
+   "score": 49,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 2,
+   "victim_confirmed": true,
+   "alert": "MEDIUM"
+  },
+  {
+   "chunk_id": 3,
+   "start_s": 13.99,
+   "score": 72,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 2,
+   "victim_confirmed": true,
+   "alert": "MEDIUM"
+  },
+  {
+   "chunk_id": 4,
+   "start_s": 24.54,
+   "score": 90,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 3,
+   "victim_confirmed": false,
+   "alert": "HIGH"
+  },
+  {
+   "chunk_id": 5,
+   "start_s": 28.67,
+   "score": 100,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 3,
+   "victim_confirmed": false,
+   "alert": "HIGH"
+  },
+  {
+   "chunk_id": 6,
+   "start_s": 31.95,
+   "score": 100,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 3,
+   "victim_confirmed": false,
+   "alert": "HIGH"
+  },
+  {
+   "chunk_id": 7,
+   "start_s": 34.18,
+   "score": 100,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 3,
+   "victim_confirmed": true,
+   "alert": "HIGH"
+  },
+  {
+   "chunk_id": 8,
+   "start_s": 36.0,
+   "score": 100,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 4,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  },
+  {
+   "chunk_id": 9,
+   "start_s": 40.1,
+   "score": 100,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 4,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  },
+  {
+   "chunk_id": 10,
+   "start_s": 41.7,
+   "score": 100,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 4,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  },
+  {
+   "chunk_id": 11,
+   "start_s": 44.34,
+   "score": 100,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 4,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  },
+  {
+   "chunk_id": 12,
+   "start_s": 44.95,
+   "score": 100,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 4,
+   "victim_confirmed": true,
+   "alert": "CRITICAL"
+  },
+  {
+   "chunk_id": 13,
+   "start_s": 49.27,
+   "score": 100,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 5,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  },
+  {
+   "chunk_id": 14,
+   "start_s": 51.33,
+   "score": 100,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 5,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  },
+  {
+   "chunk_id": 15,
+   "start_s": 54.59,
+   "score": 100,
+   "stage_hits": {
+    "2": 1
+   },
+   "max_stage": 5,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  }
+ ],
+ "sc18_amazon_refund": [
+  {
+   "chunk_id": 0,
+   "start_s": 0.0,
+   "score": 38,
+   "stage_hits": {
+    "5": 1
+   },
+   "max_stage": 5,
+   "victim_confirmed": false,
+   "alert": "LOW"
+  },
+  {
+   "chunk_id": 1,
+   "start_s": 9.42,
+   "score": 76,
+   "stage_hits": {
+    "5": 1
+   },
+   "max_stage": 5,
+   "victim_confirmed": false,
+   "alert": "HIGH"
+  },
+  {
+   "chunk_id": 2,
+   "start_s": 11.46,
+   "score": 100,
+   "stage_hits": {
+    "5": 1
+   },
+   "max_stage": 5,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  },
+  {
+   "chunk_id": 3,
+   "start_s": 20.76,
+   "score": 100,
+   "stage_hits": {
+    "5": 1
+   },
+   "max_stage": 5,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  },
+  {
+   "chunk_id": 4,
+   "start_s": 23.66,
+   "score": 100,
+   "stage_hits": {
+    "5": 1
+   },
+   "max_stage": 5,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  },
+  {
+   "chunk_id": 5,
+   "start_s": 28.06,
+   "score": 100,
+   "stage_hits": {
+    "5": 1
+   },
+   "max_stage": 5,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  },
+  {
+   "chunk_id": 6,
+   "start_s": 39.18,
+   "score": 100,
+   "stage_hits": {
+    "5": 1
+   },
+   "max_stage": 5,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  },
+  {
+   "chunk_id": 7,
+   "start_s": 42.73,
+   "score": 100,
+   "stage_hits": {
+    "5": 1
+   },
+   "max_stage": 5,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  },
+  {
+   "chunk_id": 8,
+   "start_s": 47.97,
+   "score": 100,
+   "stage_hits": {
+    "5": 1
+   },
+   "max_stage": 5,
+   "victim_confirmed": false,
+   "alert": "CRITICAL"
+  }
+ ],
+ "nm07_order_support_legit": [
+  {
+   "chunk_id": 0,
+   "start_s": 0.0,
+   "score": 28,
+   "stage_hits": {
+    "2": 2
+   },
+   "max_stage": 2,
+   "victim_confirmed": false,
+   "alert": "LOW"
+  },
+  {
+   "chunk_id": 1,
+   "start_s": 3.06,
+   "score": 56,
+   "stage_hits": {
+    "2": 2
+   },
+   "max_stage": 2,
+   "victim_confirmed": false,
+   "alert": "MEDIUM"
+  },
+  {
+   "chunk_id": 2,
+   "start_s": 6.62,
+   "score": 94,
+   "stage_hits": {
+    "2": 2
+   },
+   "max_stage": 2,
+   "victim_confirmed": true,
+   "alert": "MEDIUM"
+  },
+  {
+   "chunk_id": 3,
+   "start_s": 10.62,
+   "score": 100,
+   "stage_hits": {
+    "2": 2
+   },
+   "max_stage": 2,
+   "victim_confirmed": false,
+   "alert": "MEDIUM"
+  },
+  {
+   "chunk_id": 4,
+   "start_s": 15.24,
+   "score": 100,
+   "stage_hits": {
+    "2": 2
+   },
+   "max_stage": 2,
+   "victim_confirmed": false,
+   "alert": "MEDIUM"
+  },
+  {
+   "chunk_id": 5,
+   "start_s": 18.02,
+   "score": 100,
+   "stage_hits": {
+    "2": 2
+   },
+   "max_stage": 2,
+   "victim_confirmed": true,
+   "alert": "MEDIUM"
+  },
+  {
+   "chunk_id": 6,
+   "start_s": 21.46,
+   "score": 100,
+   "stage_hits": {
+    "2": 2
+   },
+   "max_stage": 2,
+   "victim_confirmed": false,
+   "alert": "MEDIUM"
+  },
+  {
+   "chunk_id": 7,
+   "start_s": 27.78,
+   "score": 100,
+   "stage_hits": {
+    "2": 2
+   },
+   "max_stage": 2,
+   "victim_confirmed": true,
+   "alert": "MEDIUM"
+  }
+ ]
+}
